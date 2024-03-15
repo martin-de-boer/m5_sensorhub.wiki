@@ -3,9 +3,11 @@ Welcome to the m5_sensorhub wiki!
 # Wiring and installation
 Please follow the guide as written in the _readme.md_ file or visit the following page: [readme website](https://martin-de-boer.github.io/m5_sensorhub/)
 
-The image above is a sketch of how the M5stack is connected to a netwerk. For this netwerk we used several components. We used the M5stack with its own components connected with a POE injector via an ethernet cable. This POE injector is via its own ethernet cable connected with the router. This way, a laptop or computer can easily be connected to the router with WiFi. In the next few paragraphs we explain in more detail what each component does.
+The image above is a sketch of how the AtomPoE is connected to a netwerk. For this netwerk we used several components. We connected the AtomPoE with its own components to a PoE injector via an ethernet cable. This PoE injector is via its own ethernet cable connected with the router. This way, a laptop or computer can easily be connected to the router via WiFi. In the next few paragraphs we'll explain in more detail what each component does.
 
-## M5stack
-The M5stack can load an Arduino code to gather information from it's sensors. For this, it uses several libraries which will be explained.
+## AtomPoE
+The AtomPoE can load an Arduino code to gather information from it's sensors. For this, we used three libraries: the Adafruit_SGP30, M5AtomS3 and M5UnitENV
+library.
 
-### 
+### M5AtomS3 Library
+The main function of this library is to make coding the atom much more easy and make the display work quite easily. This lib
