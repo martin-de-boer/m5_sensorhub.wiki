@@ -12,7 +12,7 @@ library.
 ### M5AtomS3 Library
 The main function of this library is to make coding the atom much more easy and make the display work without having to code a lot. 
 
-### Adafruit_SGP30
+### Adafruit_SGP30 Library
 
 
-### M5UnitENV
+### M5UnitENV Library
