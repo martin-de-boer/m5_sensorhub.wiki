@@ -9,6 +9,8 @@ The image above is a sketch of how the AtomPoE is connected to a netwerk. For th
 The AtomPoE can load an Arduino code to gather information from it's sensors. For this, we used three libraries: the Adafruit_SGP30, M5AtomS3 and M5UnitENV
 library.
 
+## Libraries
+
 ### M5AtomS3 Library
 The main function of this library is to make coding the atom easier and make the display work without having to code a lot. 
 
