@@ -8,13 +8,13 @@ The image above is a sketch of how the AtomPoE is connected to a netwerk. For th
 ## AtomPoE
 The AtomPoE can load an Arduino code to gather information from it's sensors. For this, we used three libraries: the Adafruit_SGP30, M5AtomS3 and M5UnitENV library. The AtomPoE also has a small display where it can display information, like information from the sensor units.
 
-##  
+## Mini TVOC/eCO2 Gas Unit
 
 
-## 
+## ENV. III Sensor Unit
 
 
-## 
+## Grove Gas sensor MQ9
 
 
 ## Libraries
