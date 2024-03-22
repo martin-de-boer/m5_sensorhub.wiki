@@ -17,4 +17,4 @@ The main function of this library is to make coding the atom easier and make the
 This library is a library meant for use together with the gas and air quality sensor. The library makes it easy to set up the sensor.
 
 ### M5UnitENV Library
-This library is for use with the M5Unit-ENV-III. This component houses two sensors and the library makes it easy to set up.
+This library is for use with the M5Unit-ENV-III. This component houses the QMP6988-sensor and SHT30-sensor, and the library makes it easy to set up.
